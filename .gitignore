@@ -1,0 +1,31 @@
+# V-World API 키 (저장소에 커밋 금지)
+config.json
+config.json.*.tmp
+*.bimon-vworld.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# V-World 저장금지 원칙: 권위 데이터 raw 응답은 디스크에 영구 저장하지 않는다.
+# 임시 덤프가 생기면 여기서 무시한다.
+scratch/
+*.geojson
+
+# Windows installer build outputs
+installer/build/
+installer/dist/
+registration.log
+
+# Local BimOn Studio project and generated review reports
+/.agents/BimOnStudio/
+/BimOn-results/
+
+# Historical design and development material kept in the local workspace
+/examples/
+/tests/
+/korea-optimal-concept-design-master-plan.html
+/solar-setback-module-design-v1.0.html

@@ -1,0 +1,6 @@
+# VWorld 클라이언트 + MCP 서버 (마스터플랜 Phase 1 — 데이터 계층)
+requests>=2.31
+pyproj>=3.6
+shapely>=2.0
+mcp>=1.0,<2       # server.py uses the MCP SDK v1 FastMCP API
+tomlkit>=0.13    # Preserve Codex configuration during registration

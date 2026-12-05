@@ -1,0 +1,10 @@
+{
+  "_설명": "Claude Desktop의 claude_desktop_config.json 의 mcpServers 에 아래 'BimOn-VWorld' 항목을 병합하세요. 키는 VWorld/config.json('vworld_key')에서 읽습니다(여기에 키를 넣지 않아도 됩니다).",
+  "_제작": "JungGeun Park (소주장군) · github.com/General-Soju · BimOn AI 제품군",
+  "mcpServers": {
+    "BimOn-VWorld": {
+      "command": "python",
+      "args": ["D:\\개발관련\\VWorld\\server.py"]
+    }
+  }
+}
